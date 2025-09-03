@@ -23,18 +23,18 @@ packages = [
 ]
 
 [tool.poetry.dependencies]
-python = ">=3.9,<3.12"
+python = "3.12.11"
 pydantic = "^2.4.0"
 pyproj = "^3.4.0"
 networkx = "^2.8.6"
 shapely = ">=1.8"
 geojson-pydantic = "^1.0.0"
 numpy = "^1.20.3"
-pendulum = "^2.1.2"
+pendulum = "^3.1.0"
 matplotlib = { version = "^3.7.1", optional = true }
 traitlets = "<=5.9.0"
 yprov4wfs = ">=0.0.8"
-xarray = ">=2022.11.0,<=2024.3.0"
+xarray = ">=0.12.3,<2025.1.2"   # allows 2024.3.0
 dask = ">=2023.4.0,<2025.2.0"
 
 [tool.poetry.group.dev.dependencies]
@@ -45,7 +45,7 @@ black = "^22.3.0"
 isort = "^5.10.1"
 pre-commit = "^2.20.0"
 pytest-cov = "^4.0.0"
-
+xarray = ">=0.12.3,<2025.1.2"   # allows 2024.3.0
 [tool.poetry.extras]
 plot = ["matplotlib"]
 
